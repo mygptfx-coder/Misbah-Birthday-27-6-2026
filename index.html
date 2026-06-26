@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Misbah! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="custom-cursor"></div>
+    <div id="cursor-particle-container"></div>
+
+    <div id="loading-screen">
+        <div class="loader-content">
+            <div class="heart-loader">
+                <i class="fas fa-heart"></i>
+            </div>
+            <h2>Preparing Misbah's Surprise...</h2>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <nav class="glass-nav">
+        <div class="nav-logo">✨ Misbah ✨</div>
+        <div class="nav-clock" id="pak-clock">PKT: --:--:--</div>
+        <div class="nav-controls">
+            <button id="btn-fullscreen" title="Toggle Fullscreen"><i class="fas fa-expand"></i></button>
+            <button id="btn-mute" title="Mute/Unmute"><i class="fas fa-volume-up"></i></button>
+            <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="0.5">
+        </div>
+    </nav>
+
+    <div class="night-sky">
+        <div class="moon"></div>
+        <div id="stars-container"></div>
+        <div id="shooting-stars-container"></div>
+        <div class="clouds cloud-1"></div>
+        <div class="clouds cloud-2"></div>
+        <div class="aurora"></div>
+        <div id="fireflies-container"></div>
+    </div>
+
+    <canvas id="fireworks-canvas"></canvas>
+    <div id="balloon-container"></div>
+    <div id="emoji-container"></div>
+
+    <main class="main-content">
+
+        <section id="hero-section" class="scroll-reveal">
+            <h1 class="glowing-gold-name">🎉 Happy Birthday Misbah 🎉</h1>
+            <div class="typing-container">
+                <span id="typing-text"></span><span class="cursor-pipe">|</span>
+            </div>
+        </section>
+
+        <section id="messages-section" class="scroll-reveal">
+            <h2>Special Wishes For You</h2>
+            <div class="messages-grid">
+                <div class="glass-card message-card">
+                    <i class="fas fa-crown gold-icon"></i>
+                    <p>"May your year ahead be as bright, beautiful, and absolutely brilliant as your presence is in my life. Happy Birthday to my amazing best friend!"</p>
+                </div>
+                <div class="glass-card message-card">
+                    <i class="fas fa-star gold-icon"></i>
+                    <p>"To the person who knows me best and stands by me through everything: Cheers to another beautiful year of laughing at our own jokes and keeping each other sane!"</p>
+                </div>
+                <div class="glass-card message-card">
+                    <i class="fas fa-cake-candles gold-icon"></i>
+                    <p>"On this wonderful day, I wish you endless happiness, boundless joy, and success in everything you chase. You deserve the world, Misbah!"</p>
+                </div>
+            </div>
+            <div class="quote-box glass-card">
+                <i class="fas fa-quote-left"></i>
+                <p id="inspirational-quote">Loading a beautiful thought for you...</p>
+                <i class="fas fa-quote-right"></i>
+            </div>
+        </section>
+
+        <section id="interactive-section" class="scroll-reveal">
+            <div class="interactive-grid">
+                
+                <div class="glass-card cake-container">
+                    <h3>Make a Wish! 🎂</h3>
+                    <div class="cake">
+                        <div class="layer layer-bottom"></div>
+                        <div class="layer layer-middle"></div>
+                        <div class="layer layer-top"></div>
+                        <div class="candle-setup">
+                            <div class="candle"><div class="flame"></div></div>
+                            <div class="candle"><div class="flame"></div></div>
+                            <div class="candle"><div class="flame"></div></div>
+                        </div>
+                    </div>
+                    <button id="btn-blow-candles" class="btn-premium"><i class="fas fa-wind"></i> Blow Candles</button>
+                </div>
+
+                <div class="glass-card gift-container">
+                    <h3>A Gift For Misbah 🎁</h3>
+                    <div class="gift-box" id="interactive-gift">
+                        <div class="gift-lid"></div>
+                        <div class="gift-ribbon"></div>
+                        <div class="gift-main"></div>
+                    </div>
+                    <div id="hidden-gift-message" class="hidden-message">
+                        <h4>✨ Surprises Inside! ✨</h4>
+                        <p>You are more than just a friend; you're family. Thank you for being you! May this year surprise you with unforgettable joys. ❤️</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="timeline-section" class="scroll-reveal">
+            <h2>Our Friendship Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">The Beginning</span>
+                        <p>How it all started! The day we became friends and changed everything for the better.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Unforgettable Memories</span>
+                        <p>Endless late-night talks, continuous inside jokes, and sharing secrets nobody else knows.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Today & Always</span>
+                        <p>Celebrating another year of life together. Standing strong, always having each other's back!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery-section" class="scroll-reveal">
+            <h2>Moments Captures 📸</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="https://picsum.photos/400/400?random=1" alt="Memory 1"><div class="gallery-overlay">✨ Best Times ✨</div></div>
+                <div class="gallery-item"><img src="https://picsum.photos/400/400?random=2" alt="Memory 2"><div class="gallery-overlay">✨ Pure Joy ✨</div></div>
+                <div class="gallery-item"><img src="https://picsum.photos/400/400?random=3" alt="Memory 3"><div class="gallery-overlay">✨ Endless Smiles ✨</div></div>
+                <div class="gallery-item"><img src="https://picsum.photos/400/400?random=4" alt="Memory 4"><div class="gallery-overlay">✨ Golden Days ✨</div></div>
+                <div class="gallery-item"><img src="https://picsum.photos/400/400?random=5" alt="Memory 5"><div class="gallery-overlay">✨ Side by Side ✨</div></div>
+                <div class="gallery-item"><img src="https://picsum.photos/400/400?random=6" alt="Memory 6"><div class="gallery-overlay">✨ Forever Friends ✨</div></div>
+            </div>
+        </section>
+
+        <section id="controls-section" class="glass-card scroll-reveal">
+            <h3>Celebration Control Hub</h3>
+            <div class="control-buttons">
+                <button id="hub-fireworks" class="btn-premium"><i class="fas fa-fireworks"></i> Launch Fireworks</button>
+                <button id="hub-confetti" class="btn-premium"><i class="fas fa-sparkles"></i> Drop Confetti</button>
+                <button id="hub-restart" class="btn-premium"><i class="fas fa-redo"></i> Restart Celebration</button>
+                <button id="hub-download" class="btn-premium"><i class="fas fa-download"></i> Download Greeting Card</button>
+            </div>
+            
+            <div class="share-cluster">
+                <p>Share the Love:</p>
+                <button id="share-wa" class="share-btn wa" title="Share via WhatsApp"><i class="fab fa-whatsapp"></i></button>
+                <button id="share-fb" class="share-btn fb" title="Share via Facebook"><i class="fab fa-facebook-f"></i></button>
+                <button id="share-x" class="share-btn x" title="Share via X"><i class="fab fa-x-twitter"></i></button>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="epilogue-screen" class="hidden-overlay">
+        <div class="epilogue-box glass-card">
+            <h2 id="epilogue-title">Once Again Happy Birthday Misbah! Wishing You a Wonderful Year Ahead! 🎉❤️</h2>
+            <p>May your smile never fade away.</p>
+            <button id="btn-close-epilogue" class="btn-premium">Back to Site</button>
+        </div>
+    </div>
+
+    <canvas id="download-canvas" style="display: none;"></canvas>
+
+    <footer>
+        <p>Made with <i class="fas fa-heart heartbeat-icon"></i> by Your Friend</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
